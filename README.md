@@ -17,6 +17,8 @@ This project was developed as a complete end-to-end ML analytics solution featur
 
 The platform transforms traditional machine learning workflows into a visually stunning AI-driven experience inspired by Tesla OS, OpenAI interfaces, JARVIS HUD systems, and modern SaaS analytics platforms.
 
+[Compare the three published regression runs on ZAURA](https://zaura.world/work/engineering/neurovision) using MAE, RMSE, MSE and R². The interactive chart links back to the source data.
+
 ## ✨ Core Features
 
 * 📂 Smart Dataset Upload & Analysis
